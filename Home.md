@@ -4,4 +4,4 @@ Dans un graphe, il est parfois important d'obtenir un sous-graphe sans cycle en 
 
 #Sources
 
-https://www-apr.lip6.fr/~buixuan/files/aaga2015/FVS/vfs_bafna.pdf
+Article : https://www-apr.lip6.fr/~buixuan/files/aaga2015/FVS/vfs_bafna.pdf
