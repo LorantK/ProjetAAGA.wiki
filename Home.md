@@ -3,5 +3,5 @@
 Dans un graphe, il est parfois important d'obtenir un sous-graphe sans cycle en enlevant le moins de points possible. Pour cela on s'intéresse au problème du Feedback Vertex Set. Ce problème étant NP-Complet, l'algorithme Bafna-Berman-Fujito propose un algorithme avec une approximation de 2.
 
 #Sources
-
+Feedback Vertex Set : https://en.wikipedia.org/wiki/Feedback_vertex_set
 Article : https://www-apr.lip6.fr/~buixuan/files/aaga2015/FVS/vfs_bafna.pdf
