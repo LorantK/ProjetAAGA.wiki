@@ -1,1 +1,8 @@
-Tu cliques sur run, et ça lance l'algo
+# Executer l'algorithme sur l'ensemble de points fournis 
+ant run
+# Exemple d'implémentation
+
+  public ArrayList<Point> calculFVS(ArrayList<Point> points) {
+    return Evaluation.calculFVS(points);
+  }
+
