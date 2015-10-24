@@ -1,3 +1,4 @@
+#Déroulement de l'algorithme
 L'algorithme se déroule de la manière suivante : 
 Prenant en paramètre l'ensemble de point V, on va tout d'abord enlever de l'ensemble tous les points de degré 1.
 
