@@ -1,0 +1,2 @@
+#Historique
+Ceci est la première unique version de l'implémentation. Ce projet n'étant que pour nos études, il ne sera plus mis à jour. Mais avec la magie de l'open source, libre à vous de le réutiliser et de l'améliorer.
