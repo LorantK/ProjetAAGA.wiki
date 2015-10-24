@@ -11,3 +11,6 @@ Si vous voulez appeler l'algorithme dans vos projets, il suffit d'appeler la mé
 ```java
    Evaluation.calculFVS(points);
 ```
+
+#Documentation
+Pour plus de précisions, veuillez consultez la javadoc dans le dossier docs
