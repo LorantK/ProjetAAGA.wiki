@@ -1,5 +1,5 @@
 #Récupérer l'implémentation
-Il vous suffit simplement d'ajouter le JAR en tant que librairie dans vos projets !
+Cet implémentation n'ayant besoin d'aucune librairie, il vous suffit simplement d'ajouter le JAR en tant que librairie dans vos projets !
 
 # Executer l'algorithme sur l'ensemble de points fournis 
 Avec la commande suivante, vous disposerez d'une interface graphique pouvant générer une liste de point aléatoires et appliquer l'algorithme dessus, afin de pouvoir tester.
