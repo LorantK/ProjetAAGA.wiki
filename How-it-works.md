@@ -14,4 +14,6 @@ Une fois cela fait, on ajoute chaque point dont le poids est égal à 0 dans la 
 
 Une fois l'ensemble V vide, on récupère le premier élément de la pile et on vérifie si en l'enlevant de la liste F, cette dernière est toujours un Feedback Vertex Set. Si oui, on peut l'enlever de la liste F.
 
+#PseudoCode
+
 
