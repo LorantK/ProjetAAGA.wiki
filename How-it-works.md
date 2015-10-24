@@ -15,5 +15,30 @@ Une fois cela fait, on ajoute chaque point dont le poids est égal à 0 dans la 
 Une fois l'ensemble V vide, on récupère le premier élément de la pile et on vérifie si en l'enlevant de la liste F, cette dernière est toujours un Feedback Vertex Set. Si oui, on peut l'enlever de la liste F.
 
 #PseudoCode
-
+```
+Input: an undirected graph G = (V,E) with vertex weights w : V → Q+
+Output: a feedback vertex set F
+Initialize F = {u ∈ V : w(u)=0}, V = V − F. [i = 0]
+Cleanup(G)
+While V 6= ∅ do
+   [i ← i + 1]
+   If G contains a semidisjoint cycle C, then
+      Let γ ← min{w(u) : u ∈ V (C)}.
+      Set w(u) ← w(u) − γ, ∀u ∈ V (C).
+      [Gi = C and wi(u) = γ, ∀u ∈ V (C)]
+   Else [G is clean and contains no semidisjoint cycle]
+      Let γ ← min{w(u)/(d(u) − 1) : u ∈ V }.
+      Set w(u) ← w(u) − γ(d(u) − 1), ∀u ∈ V .
+      [Gi = G and wi(u) = γ(d(u) − 1), ∀u ∈ V ]
+   For each u ∈ V with w(u) = 0 do
+      Remove u from V , add it to F, and push it onto STACK.
+   Cleanup(G)
+While STACK 6= ∅ do
+   Let u ← pop(STACK).
+   If F − {u} is an FVS in original G, then [u is redundant]
+      Remove u from F.
+Cleanup(G):
+   While G contains a vertex of degree at most 1, remove it along with
+      any incident edges.
+```
 
